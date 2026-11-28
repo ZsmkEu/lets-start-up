@@ -1,0 +1,49 @@
+name: Import project website
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'site-upload-1.zip'
+      - 'site-upload-2.zip'
+permissions:
+  contents: write
+concurrency:
+  group: website-import
+  cancel-in-progress: false
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Import prepared website files
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ ! -f site-upload-1.zip || ! -f site-upload-2.zip ]]; then
+            echo "Both upload archives must be present."
+            exit 0
+          fi
+          python3 - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile
+          allowed = {
+              'site-upload-1.zip': {'content.js', 'CTI-ME.txt', 'assets/mini-country.jpg', 'assets/beskids.jpg', 'assets/classroom.jpg', 'assets/newsletter-02-en.pdf', 'assets/museum.jpg', 'assets/newsletter-01-en.pdf', 'assets/fair.jpg', 'assets/romania.jpg', 'assets/ideas.jpg', 'assets/eu-flag.png', 'assets/worksheet.jpg'},
+              'site-upload-2.zip': {'assets/newsletter-02-cz.pdf'}
+          }
+          for archive, names in allowed.items():
+              with ZipFile(archive) as z:
+                  assert set(z.namelist()) == names, 'Unexpected archive contents'
+                  assert sum(i.file_size for i in z.infolist()) < 50_000_000
+                  for name in sorted(names):
+                      target = Path(name)
+                      target.parent.mkdir(parents=True, exist_ok=True)
+                      target.write_bytes(z.read(name))
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- content.js CTI-ME.txt assets
+          git rm -- site-upload-1.zip site-upload-2.zip
+          git commit -m "Import Erasmus+ website content and media"
+          git push origin HEAD:main
