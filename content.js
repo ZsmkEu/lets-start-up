@@ -20,7 +20,17 @@ window.PROJECT_ITEMS = [
         },
         "url": "https://www.instagram.com/skolakuderikova/"
       }
-    ]
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Prague_Castle_from_Charles_Bridge%2C_August_2025.jpg/960px-Prague_Castle_from_Charles_Bridge%2C_August_2025.jpg",
+    "alt": {
+      "cs": "Pohled na Pražský hrad a Vltavu",
+      "en": "View of Prague Castle and the Vltava"
+    },
+    "imageCredit": {
+      "cs": "Ilustrační foto Prahy · Kawon Kez Sel, Wikimedia Commons (CC0)",
+      "en": "Illustrative photograph of Prague · Kawon Kez Sel, Wikimedia Commons (CC0)"
+    },
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Prague_Castle_from_Charles_Bridge,_August_2025.jpg"
   },
   {
     "id": "fair25",
@@ -394,7 +404,16 @@ window.PROJECT_ITEMS = [
         "url": "https://www.instagram.com/reel/DXFblbpDJMa/"
       }
     ],
-    "video": "https://www.instagram.com/reel/DXFblbpDJMa/"
+    "video": "https://www.instagram.com/reel/DXFblbpDJMa/",
+    "image": "assets/romania.jpg",
+    "alt": {
+      "cs": "Skupina účastníků rumunské mobility",
+      "en": "Group of participants during the Romanian mobility"
+    },
+    "imageCredit": {
+      "cs": "Fotografie z rumunské mobility, nikoli náhled videa.",
+      "en": "Photograph from the Romanian mobility, not a video still."
+    }
   },
   {
     "id": "video-cz",
@@ -444,7 +463,16 @@ window.PROJECT_ITEMS = [
         },
         "url": "https://scoala4.ro/galerie/mobilitatea-1-erasmus-tecuci-aprilie-2026"
       }
-    ]
+    ],
+    "image": "assets/romania.jpg",
+    "alt": {
+      "cs": "Účastníci projektu u vody v Rumunsku",
+      "en": "Project participants by the water in Romania"
+    },
+    "imageCredit": {
+      "cs": "Projektový archiv · Rumunsko",
+      "en": "Project archive · Romania"
+    }
   },
   {
     "id": "partner-cz",
@@ -480,7 +508,16 @@ window.PROJECT_ITEMS = [
         },
         "url": "https://www.instagram.com/skolakuderikova/"
       }
-    ]
+    ],
+    "image": "assets/classroom.jpg",
+    "alt": {
+      "cs": "Žáci při práci s projektovým plakátem",
+      "en": "Pupils working with a project poster"
+    },
+    "imageCredit": {
+      "cs": "Projekt pokračuje ve výuce v české škole.",
+      "en": "Project learning continues in the Czech school."
+    }
   },
   {
     "id": "partner-ro",
@@ -502,7 +539,16 @@ window.PROJECT_ITEMS = [
         },
         "url": "https://scoala4.ro/proiecte/erasmus"
       }
-    ]
+    ],
+    "image": "assets/romania.jpg",
+    "alt": {
+      "cs": "Společná fotografie účastníků v Rumunsku",
+      "en": "Group photograph of participants in Romania"
+    },
+    "imageCredit": {
+      "cs": "Společné setkání v Rumunsku.",
+      "en": "Joint meeting in Romania."
+    }
   },
   {
     "id": "partner-tr",
@@ -524,7 +570,8 @@ window.PROJECT_ITEMS = [
         },
         "url": "https://haydarakcelik.meb.k12.tr/"
       }
-    ]
+    ],
+    "countryVisual": "tr"
   },
   {
     "id": "gallery-cz",
