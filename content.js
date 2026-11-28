@@ -527,15 +527,7 @@ window.PROJECT_ITEMS = [
         "url": "https://portal.gov.cz/en/rozcestniky/czech-educational-system-RZC-40"
       }
     ],
-    "image": "assets/classroom.jpg",
-    "alt": {
-      "cs": "Žáci při práci s projektovým plakátem",
-      "en": "Pupils working with a project poster"
-    },
-    "imageCredit": {
-      "cs": "Projektové aktivity ve výuce",
-      "en": "Project activities in the classroom"
-    }
+    "visual": "cz"
   },
   {
     "id": "partner-ro",
@@ -565,15 +557,7 @@ window.PROJECT_ITEMS = [
         "url": "https://www.oecd.org/en/publications/education-and-skills-in-romania_594cbb5d-en/full-report/school-education-giving-every-student-a-fair-chance-to-succeed_077ae82a.html"
       }
     ],
-    "image": "assets/romania.jpg",
-    "alt": {
-      "cs": "Společná fotografie účastníků v Rumunsku",
-      "en": "Group photograph of participants in Romania"
-    },
-    "imageCredit": {
-      "cs": "Společné setkání v Rumunsku.",
-      "en": "Joint meeting in Romania."
-    }
+    "visual": "ro"
   },
   {
     "id": "partner-tr",
@@ -610,7 +594,6 @@ window.PROJECT_ITEMS = [
         "url": "https://wenr.wes.org/country-profiles/country-overview/turkiye-country-overview/"
       }
     ],
-    "countryVisual": "tr",
     "visual": "tr"
   },
   {
