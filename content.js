@@ -494,8 +494,8 @@ window.PROJECT_ITEMS = [
       "en": "ZŠ M. Kudeříkové, Havířov"
     },
     "body": {
-      "cs": "Česko · koordinátorská škola",
-      "en": "Czechia · project coordinator"
+      "cs": "Česko · Havířov · koordinátorská škola\n\nZákladní škola s 1.–9. ročníkem. V Česku trvá povinná školní docházka devět let. Základní vzdělávání se dělí na pětiletý první stupeň a čtyřletý druhý stupeň. Povinný je také poslední rok předškolního vzdělávání. Po základní škole mohou žáci pokračovat na střední škole.",
+      "en": "Czechia · Havířov · coordinating school\n\nA basic school covering Years 1–9. Compulsory school attendance in Czechia lasts nine years, with five years of primary and four years of lower secondary education. The final year of pre-primary education is also compulsory. Pupils can then continue to upper secondary school."
     },
     "links": [
       {
@@ -518,6 +518,13 @@ window.PROJECT_ITEMS = [
           "en": "Instagram"
         },
         "url": "https://www.instagram.com/skolakuderikova/"
+      },
+      {
+        "label": {
+          "cs": "Vzdělávací systém v Česku",
+          "en": "Education system in Czechia"
+        },
+        "url": "https://portal.gov.cz/en/rozcestniky/czech-educational-system-RZC-40"
       }
     ],
     "image": "assets/classroom.jpg",
@@ -539,8 +546,8 @@ window.PROJECT_ITEMS = [
       "en": "Școala Gimnazială „Ion Petrovici”"
     },
     "body": {
-      "cs": "Rumunsko · Tecuci",
-      "en": "Romania · Tecuci"
+      "cs": "Rumunsko · Tecuci\n\nZákladní škola s přípravným ročníkem a 1.–8. ročníkem. V Rumunsku se po přípravném ročníku děti učí čtyři roky na prvním stupni a další čtyři na druhém stupni. Následuje střední vzdělávání, obvykle v 9.–12. ročníku. Na rozdíl od Česka je povinné i středoškolské vzdělávání.",
+      "en": "Romania · Tecuci\n\nA school covering the preparatory year and Years 1–8. In Romania, the preparatory year is followed by four years of primary and four years of lower secondary education. Upper secondary education usually covers Years 9–12. Unlike in Czechia, upper secondary education is also compulsory."
     },
     "links": [
       {
@@ -549,6 +556,13 @@ window.PROJECT_ITEMS = [
           "en": "School website"
         },
         "url": "https://scoala4.ro/proiecte/erasmus"
+      },
+      {
+        "label": {
+          "cs": "Vzdělávací systém v Rumunsku",
+          "en": "Education system in Romania"
+        },
+        "url": "https://cnred.edu.ro/en/Education-System-in-Romania/"
       }
     ],
     "image": "assets/romania.jpg",
@@ -570,8 +584,8 @@ window.PROJECT_ITEMS = [
       "en": "Haydar Akçelik Kız Mesleki ve Teknik Anadolu Lisesi"
     },
     "body": {
-      "cs": "Turecko",
-      "en": "Türkiye"
+      "cs": "Turecko · Istanbul\n\nDívčí střední odborná a technická škola. V Turecku trvá povinná školní docházka 12 let. Systém se dělí na tři čtyřleté stupně (4 + 4 + 4). Naše partnerská škola patří do posledního stupně a nabízí dívkám odborné vzdělávání. V Turecku existují také školy, které navštěvují společně dívky i chlapci.",
+      "en": "Türkiye · Istanbul\n\nA girls’ vocational and technical upper secondary school. Compulsory schooling in Türkiye lasts 12 years, divided into three four-year stages (4 + 4 + 4). Our partner school belongs to the final stage and provides vocational education for girls. Türkiye also has co-educational schools."
     },
     "links": [
       {
@@ -580,6 +594,20 @@ window.PROJECT_ITEMS = [
           "en": "School website"
         },
         "url": "https://haydarakcelik.meb.k12.tr/"
+      },
+      {
+        "label": {
+          "cs": "O partnerské škole",
+          "en": "About the partner school"
+        },
+        "url": "https://haydarakcelik.meb.k12.tr/tema/okulumuz_hakkinda.php"
+      },
+      {
+        "label": {
+          "cs": "Vzdělávací systém v Turecku",
+          "en": "Education system in Türkiye"
+        },
+        "url": "https://www.etf.europa.eu/sites/default/files/2026-02/Country%20Fiche%202025_Turkiye_EN_web.pdf"
       }
     ],
     "countryVisual": "tr",
