@@ -21,16 +21,17 @@ window.PROJECT_ITEMS = [
         "url": "https://www.instagram.com/skolakuderikova/"
       }
     ],
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Prague_Castle_from_Charles_Bridge%2C_August_2025.jpg/960px-Prague_Castle_from_Charles_Bridge%2C_August_2025.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Prague_Castle_from_Charles_Bridge%2C_August_2025.jpg/960px-Prague_Castle_from_Charles_Bridge%2C_August_2025.jpg",
     "alt": {
-      "cs": "Pohled na Pražský hrad a Vltavu",
-      "en": "View of Prague Castle and the Vltava"
+      "cs": "Pražský hrad z Karlova mostu",
+      "en": "Prague Castle from Charles Bridge"
     },
     "imageCredit": {
-      "cs": "Ilustrační foto Prahy · Kawon Kez Sel, Wikimedia Commons (CC0)",
-      "en": "Illustrative photograph of Prague · Kawon Kez Sel, Wikimedia Commons (CC0)"
+      "cs": "Ilustrační foto · Kawon Kez Sel · CC0",
+      "en": "Illustrative photograph · Kawon Kez Sel · CC0"
     },
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Prague_Castle_from_Charles_Bridge,_August_2025.jpg"
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Prague_Castle_from_Charles_Bridge%2C_August_2025.jpg",
+    "visual": "castle"
   },
   {
     "id": "fair25",
@@ -170,7 +171,8 @@ window.PROJECT_ITEMS = [
         },
         "url": "https://www.skolakuderikova.cz/prispevky/erasmus-297.php"
       }
-    ]
+    ],
+    "visual": "tr"
   },
   {
     "id": "fair26",
@@ -200,7 +202,8 @@ window.PROJECT_ITEMS = [
         },
         "url": "https://www.instagram.com/p/Dfzgf_Rxdcg/"
       }
-    ]
+    ],
+    "visual": "fair"
   },
   {
     "id": "final",
@@ -214,7 +217,8 @@ window.PROJECT_ITEMS = [
       "cs": "Plánovaná online soutěž podnikatelských plánů. Týmy mají představit a obhájit své návrhy. Výsledky doplníme po realizaci.",
       "en": "Planned online business plan competition. Teams are expected to present and defend their proposals. Results will be added after the event."
     },
-    "status": "planned"
+    "status": "planned",
+    "visual": "idea"
   },
   {
     "id": "brochure",
@@ -228,7 +232,8 @@ window.PROJECT_ITEMS = [
       "cs": "Plánovaná společná brožura o sociálním podnikání a uzavření projektu do 30. září 2027.",
       "en": "A joint brochure on social entrepreneurship and project completion by 30 September 2027 are planned."
     },
-    "status": "planned"
+    "status": "planned",
+    "visual": "book"
   },
   {
     "id": "reuse",
@@ -352,7 +357,8 @@ window.PROJECT_ITEMS = [
         },
         "url": "assets/newsletter-01-en.pdf"
       }
-    ]
+    ],
+    "visual": "book"
   },
   {
     "id": "n2",
@@ -381,7 +387,8 @@ window.PROJECT_ITEMS = [
         },
         "url": "assets/newsletter-02-en.pdf"
       }
-    ]
+    ],
+    "visual": "book"
   },
   {
     "id": "video-ro",
@@ -571,7 +578,8 @@ window.PROJECT_ITEMS = [
         "url": "https://haydarakcelik.meb.k12.tr/"
       }
     ],
-    "countryVisual": "tr"
+    "countryVisual": "tr",
+    "visual": "tr"
   },
   {
     "id": "gallery-cz",
@@ -615,7 +623,8 @@ window.PROJECT_ITEMS = [
       "cs": "🇨🇿 Poznej zemi",
       "en": "🇨🇿 Meet the country"
     },
-    "links": []
+    "links": [],
+    "visual": "cz"
   },
   {
     "id": "explore-ro",
@@ -632,7 +641,8 @@ window.PROJECT_ITEMS = [
       "cs": "🇷🇴 Poznej zemi",
       "en": "🇷🇴 Meet the country"
     },
-    "links": []
+    "links": [],
+    "visual": "ro"
   },
   {
     "id": "explore-tr",
@@ -649,7 +659,8 @@ window.PROJECT_ITEMS = [
       "cs": "🇹🇷 Poznej zemi",
       "en": "🇹🇷 Meet the country"
     },
-    "links": []
+    "links": [],
+    "visual": "tr"
   },
   {
     "id": "tour-cz1",
@@ -718,7 +729,18 @@ window.PROJECT_ITEMS = [
         },
         "url": "https://www.hrad.cz/cs/prazsky-hrad-pro-navstevniky"
       }
-    ]
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Prague_Castle_from_Charles_Bridge%2C_August_2025.jpg/960px-Prague_Castle_from_Charles_Bridge%2C_August_2025.jpg",
+    "alt": {
+      "cs": "Pražský hrad z Karlova mostu",
+      "en": "Prague Castle from Charles Bridge"
+    },
+    "imageCredit": {
+      "cs": "Ilustrační foto · Kawon Kez Sel · CC0",
+      "en": "Illustrative photograph · Kawon Kez Sel · CC0"
+    },
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Prague_Castle_from_Charles_Bridge%2C_August_2025.jpg",
+    "visual": "castle"
   },
   {
     "id": "tour-ro1",
@@ -750,7 +772,18 @@ window.PROJECT_ITEMS = [
         },
         "url": "https://muzeul-satului.ro/en/descopera/"
       }
-    ]
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Bucharest-Village_Museum-House.jpg",
+    "alt": {
+      "cs": "Tradiční dům v muzeu v Bukurešti",
+      "en": "Traditional house in Bucharest’s Village Museum"
+    },
+    "imageCredit": {
+      "cs": "Ilustrační foto · Gutza · CC BY-SA 3.0",
+      "en": "Illustrative photograph · Gutza · CC BY-SA 3.0"
+    },
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Bucharest-Village_Museum-House.jpg",
+    "visual": "house"
   },
   {
     "id": "tour-ro2",
@@ -782,7 +815,18 @@ window.PROJECT_ITEMS = [
         },
         "url": "https://peles.ro/ro/"
       }
-    ]
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Pele%C8%99_Castle.jpg/960px-Pele%C8%99_Castle.jpg",
+    "alt": {
+      "cs": "Zámek Peleș na podzim",
+      "en": "Peleș Castle in autumn"
+    },
+    "imageCredit": {
+      "cs": "Ilustrační foto · Ciprian.lazar · CC BY-SA 4.0",
+      "en": "Illustrative photograph · Ciprian.lazar · CC BY-SA 4.0"
+    },
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Pele%C8%99_Castle.jpg",
+    "visual": "castle"
   },
   {
     "id": "tour-tr1",
@@ -814,7 +858,18 @@ window.PROJECT_ITEMS = [
         },
         "url": "https://whc.unesco.org/en/list/357/"
       }
-    ]
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/GoremeFairyChimneys.jpg/960px-GoremeFairyChimneys.jpg",
+    "alt": {
+      "cs": "Skalní útvary v Göreme",
+      "en": "Fairy chimneys in Göreme"
+    },
+    "imageCredit": {
+      "cs": "Ilustrační foto · Niels Elgaard Larsen · CC BY-SA 3.0",
+      "en": "Illustrative photograph · Niels Elgaard Larsen · CC BY-SA 3.0"
+    },
+    "imageSource": "https://commons.wikimedia.org/wiki/File:GoremeFairyChimneys.jpg",
+    "visual": "rocks"
   },
   {
     "id": "tour-tr2",
@@ -846,6 +901,17 @@ window.PROJECT_ITEMS = [
         },
         "url": "https://www.ktb.gov.tr/TR-288623/gobeklitepe.html"
       }
-    ]
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/The_archaeological_site_of_G%C3%B6bekli_Tepe_-_main_excavation_area.png/960px-The_archaeological_site_of_G%C3%B6bekli_Tepe_-_main_excavation_area.png",
+    "alt": {
+      "cs": "Archeologické vykopávky v Göbekli Tepe",
+      "en": "Excavations at Göbekli Tepe"
+    },
+    "imageCredit": {
+      "cs": "Ilustrační foto · E. Kücük / German Archaeological Institute · CC BY 4.0",
+      "en": "Illustrative photograph · E. Kücük / German Archaeological Institute · CC BY 4.0"
+    },
+    "imageSource": "https://commons.wikimedia.org/wiki/File:The_archaeological_site_of_G%C3%B6bekli_Tepe_-_main_excavation_area.png",
+    "visual": "stones"
   }
 ];
