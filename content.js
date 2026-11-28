@@ -165,14 +165,14 @@ window.PROJECT_ITEMS = [
   {
     "id": "fair26",
     "kind": "journey",
-    "date": "2026",
+    "date": "30.11.2026",
     "title": {
       "cs": "Jarmark pokračuje",
       "en": "The fair continues"
     },
     "body": {
-      "cs": "Škola oznámila další vánoční jarmark. Po jeho uskutečnění doplníme zkušenosti, fotografie a konkrétní role žáků.",
-      "en": "The school has announced another Christmas fair. Experiences, photographs and pupils’ roles can be added after the event."
+      "cs": "Škola zve žáky, jejich rodiny, přátele školy i veřejnost na tradiční vánoční jarmark. Od 16:00 proběhne jarmark a vystoupení žáků, v 18:00 rozsvícení vánočního stromu a v 19:00 ukončení akce. Po uskutečnění doplníme zkušenosti, fotografie a konkrétní role žáků, pokud budou doloženy.",
+      "en": "The school invites pupils, their families, friends of the school and the wider community to its traditional Christmas fair. The fair and pupil performances begin at 16:00, the Christmas tree lights are switched on at 18:00 and the event ends at 19:00. Experiences, photographs and pupils’ roles can be added after the event, once documented."
     },
     "status": "planned",
     "links": [
@@ -182,6 +182,13 @@ window.PROJECT_ITEMS = [
           "en": "School announcement"
         },
         "url": "https://www.skolakuderikova.cz/prispevky/vanocni-jarmark-304.php"
+      },
+      {
+        "label": {
+          "cs": "Pozvánka a program na Instagramu",
+          "en": "Invitation and programme on Instagram"
+        },
+        "url": "https://www.instagram.com/p/Dfzgf_Rxdcg/"
       }
     ]
   },
