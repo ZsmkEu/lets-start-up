@@ -328,8 +328,8 @@ window.PROJECT_ITEMS = [
       "en": "From idea to business plan"
     },
     "body": {
-      "cs": "Vyber si problém, který trápí lidi nebo ohrožuje životní prostředí. Navrhni řešení a promysli, komu by pomohlo, kdo by o něj měl zájem a jak bys získal peníze na jeho uskutečnění. Co by tvému záměru pomohlo uspět? Vymysli také logo nebo slogan.",
-      "en": "Choose a problem that affects people or the environment. Propose a solution and think about who would benefit, who might be interested in it and how you would fund it. What would help your business plan succeed? Design a logo or slogan too."
+      "cs": "Vyber si problém, který trápí lidi nebo ohrožuje životní prostředí. Navrhni vlastní řešení. Promysli, komu by tvůj podnikatelský záměr pomohl, kdo by měl zájem o tvůj výrobek nebo službu a jak bys získal peníze na uskutečnění svého záměru. Co by ti pomohlo uspět? Vymysli také logo nebo slogan.",
+      "en": "Choose a problem that affects people or threatens the environment. Propose your own solution. Think about who would benefit from your business idea, who might be interested in your product or service and how you would fund your project. What would help you succeed? Design a logo or slogan too."
     },
     "image": "assets/ideas.jpg",
     "alt": {
