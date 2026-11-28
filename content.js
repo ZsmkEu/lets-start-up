@@ -608,10 +608,10 @@ window.PROJECT_ITEMS = [
   {
     "id": "gallery-cz",
     "kind": "media",
-    "date": "May 2026",
+    "date": "05/2026",
     "title": {
-      "cs": "Setkání v Česku ve fotografiích",
-      "en": "The Czech exchange in pictures"
+      "cs": "Fotogalerie z mobility v České republice",
+      "en": "Photo gallery: mobility in Czechia"
     },
     "body": {
       "cs": "Výukové materiály a fotografie z projektového archivu.",
