@@ -4,12 +4,12 @@ window.PROJECT_ITEMS = [
     "kind": "journey",
     "date": "08.10.2025",
     "title": {
-      "cs": "Start v Praze",
+      "cs": "Zahájení projektu v Praze",
       "en": "Project launch in Prague"
     },
     "body": {
-      "cs": "Česká škola představila schválený projekt na úvodním semináři Erasmus+. Do partnerství se zapojily školy ze tří zemí.",
-      "en": "The Czech school introduced the approved project at an Erasmus+ introductory seminar. The partnership brings together schools from three countries."
+      "cs": "Česká škola představila schválený projekt na úvodním semináři Erasmus+. Partnerství tvoří školy ze tří zemí.",
+      "en": "The Czech school presented the approved project at an introductory Erasmus+ seminar. The partnership brings together schools from three countries."
     },
     "status": "done",
     "links": [
@@ -27,7 +27,7 @@ window.PROJECT_ITEMS = [
       "en": "Prague Castle from Charles Bridge"
     },
     "imageCredit": {
-      "cs": "Ilustrační foto · Kawon Kez Sel · CC0",
+      "cs": "Ilustrační fotografie · Kawon Kez Sel · CC0",
       "en": "Illustrative photograph · Kawon Kez Sel · CC0"
     },
     "imageSource": "https://commons.wikimedia.org/wiki/File:Prague_Castle_from_Charles_Bridge%2C_August_2025.jpg",
@@ -42,8 +42,8 @@ window.PROJECT_ITEMS = [
       "en": "Enterprise starts at school"
     },
     "body": {
-      "cs": "Žáci spolu s projektovým týmem uspořádali vánoční jarmark. Při přípravách si procvičili plánování, tvořivost a spolupráci, během jarmarku také komunikaci s návštěvníky.",
-      "en": "Pupils and the project team organised a Christmas fair. Preparing for the event gave pupils a chance to practise planning, creativity and teamwork, as well as communicating with visitors on the day."
+      "cs": "Žáci společně s projektovým týmem uspořádali vánoční jarmark. Při přípravě rozvíjeli tvořivost, učili se plánovat a spolupracovat. Během jarmarku si procvičili také komunikaci s návštěvníky.",
+      "en": "Pupils and the project team organised a Christmas fair. Preparing for the event gave pupils a chance to develop their creativity and practise planning and teamwork. At the fair, they also practised communicating with visitors."
     },
     "status": "done",
     "image": "assets/fair.jpg",
@@ -57,12 +57,12 @@ window.PROJECT_ITEMS = [
     "kind": "journey",
     "date": "13.–16.04.2026",
     "title": {
-      "cs": "Rumunsko: od teorie k nápadům",
-      "en": "Romania: from theory to ideas"
+      "cs": "Mobilita v Rumunsku: sociální podnikání",
+      "en": "Mobility in Romania: social entrepreneurship"
     },
     "body": {
-      "cs": "V Tecuci se žáci věnovali sociálnímu podnikání a potřebám místních obyvatel. Navštívili místní podniky včetně Furtun Tec a Artesana, seznámili se s výrobou a recyklací. Čeští žáci vyprávěli o jazykových bariérách, využívání překladačů i o tom, jak se učili zvládat nové situace.",
-      "en": "In Tecuci, pupils explored social entrepreneurship and the needs of local people. They visited local businesses, including Furtun Tec and Artesana, and learnt about production and recycling. Czech pupils described the language barriers they faced, their use of translation tools and how they learnt to handle unfamiliar situations."
+      "cs": "V Tecuci se žáci věnovali sociálnímu podnikání a potřebám místních obyvatel. Navštívili místní podniky včetně Furtun Tec a Artesana, seznámili se s výrobou a recyklací. Čeští žáci vyprávěli o tom, jak překonávali jazykové bariéry, využívali překladače a zvládali nové situace.",
+      "en": "In Tecuci, pupils explored social entrepreneurship and the needs of local people. They visited local businesses, including Furtun Tec and Artesana, and learnt about production and recycling. Czech pupils described how they overcame language barriers, used translation tools and dealt with unfamiliar situations."
     },
     "status": "done",
     "image": "assets/romania.jpg",
@@ -94,7 +94,7 @@ window.PROJECT_ITEMS = [
       },
       {
         "label": {
-          "cs": "Newsletter 01 (anglicky, PDF)",
+          "cs": "Zpravodaj č. 1 (anglicky, PDF)",
           "en": "Newsletter 01 (EN, PDF)"
         },
         "url": "assets/newsletter-01-en.pdf"
@@ -106,12 +106,12 @@ window.PROJECT_ITEMS = [
     "kind": "journey",
     "date": "12.–15.05.2026",
     "title": {
-      "cs": "Česko: podnikání a příroda",
-      "en": "Czechia: enterprise and the environment"
+      "cs": "Mobilita v Česku: podnikání a životní prostředí",
+      "en": "Mobility in Czechia: enterprise and the environment"
     },
     "body": {
-      "cs": "V Havířově týmy hledaly řešení problémů životního prostředí a navrhovaly vlastní podnikatelské projekty. Navštívily Beskydy a skanzen v Rožnově pod Radhoštěm. Čeští žáci se seznamovali s novými členy skupin a ve známém prostředí se cítili jistěji. V kontaktu zůstali i prostřednictvím sociálních sítí.",
-      "en": "In Havířov, teams looked for solutions to environmental problems and developed their own business ideas. They visited the Beskids and the open-air museum in Rožnov pod Radhoštěm. Czech pupils got to know new group members and felt more confident in familiar surroundings. They also kept in touch on social media."
+      "cs": "V Havířově týmy hledaly řešení problémů životního prostředí a navrhovaly vlastní podnikatelské záměry. Navštívily Beskydy a skanzen v Rožnově pod Radhoštěm. Čeští žáci poznávali nové členy skupin a ve známém prostředí se cítili jistěji. Kontakt s ostatními udržovali také prostřednictvím sociálních sítí.",
+      "en": "In Havířov, teams looked for solutions to environmental problems and developed their own business plans. They visited the Beskids and the open-air museum in Rožnov pod Radhoštěm. Czech pupils got to know new group members and felt more confident in familiar surroundings. They also kept in touch with others on social media."
     },
     "status": "done",
     "image": "assets/beskids.jpg",
@@ -129,14 +129,14 @@ window.PROJECT_ITEMS = [
       },
       {
         "label": {
-          "cs": "Newsletter 02 (česky, PDF)",
+          "cs": "Zpravodaj č. 2 (česky, PDF)",
           "en": "Newsletter 02 (CZ, PDF)"
         },
         "url": "assets/newsletter-02-cz.pdf"
       },
       {
         "label": {
-          "cs": "Newsletter 02 (anglicky, PDF)",
+          "cs": "Zpravodaj č. 2 (anglicky, PDF)",
           "en": "Newsletter 02 (EN, PDF)"
         },
         "url": "assets/newsletter-02-en.pdf"
@@ -148,12 +148,12 @@ window.PROJECT_ITEMS = [
     "kind": "journey",
     "date": "10.–14.11.2026",
     "title": {
-      "cs": "Turecko: kultura a spolupráce",
-      "en": "Türkiye: culture and cooperation"
+      "cs": "Mobilita v Turecku: kultura a spolupráce",
+      "en": "Mobility in Türkiye: culture and cooperation"
     },
     "body": {
-      "cs": "Během prvních tří dnů žáci ve skupinách navrhovali řešení jazykových a ekologických problémů, vyzkoušeli si tradiční malování na vodní hladině, navštívili mešitu Eyüp Sultan a zúčastnili se orientačního běhu. Poznávali také historické památky Istanbulu včetně chrámu Hagia Sofia a Velkého bazaru. Součástí plánovaného programu bylo také divadlo fórum (forum theatre).",
-      "en": "During the first three days, pupils worked in groups on solutions to language and environmental problems, tried traditional marbling, visited Eyüp Sultan Mosque and took part in orienteering. They also explored Istanbul’s historic sites, including Hagia Sophia and the Grand Bazaar. Forum theatre was also planned as part of the programme."
+      "cs": "Během prvních tří dnů žáci ve skupinách navrhovali řešení jazykových a ekologických problémů, vyzkoušeli si tradiční malování na vodní hladině, navštívili mešitu Eyüp Sultan a zúčastnili se orientačního běhu. Poznávali také historické památky Istanbulu včetně Hagia Sofia a Velkého bazaru. V programu bylo naplánováno také divadlo fórum.",
+      "en": "During the first three days, pupils worked in groups on solutions to language and environmental problems, tried traditional marbling, visited Eyüp Sultan Mosque and took part in orienteering. They also explored Istanbul’s historic sites, including Hagia Sophia and the Grand Bazaar. The programme also included a planned forum theatre activity."
     },
     "status": "partial",
     "links": [
@@ -179,8 +179,8 @@ window.PROJECT_ITEMS = [
     "kind": "journey",
     "date": "30.11.2026",
     "title": {
-      "cs": "Další vánoční jarmark",
-      "en": "Another Christmas fair"
+      "cs": "Vánoční jarmark 2026",
+      "en": "Christmas fair 2026"
     },
     "body": {
       "cs": "Škola zve žáky, jejich rodiny, přátele školy i veřejnost na tradiční vánoční jarmark. V 16 hodin začíná jarmark a vystoupení žáků, v 18 hodin rozsvítíme vánoční strom a v 19 hodin akce končí. Po jarmarku zde najdete fotografie, zkušenosti žáků a informace o jejich zapojení.",
@@ -210,8 +210,8 @@ window.PROJECT_ITEMS = [
     "kind": "journey",
     "date": "27.–28.04.2027",
     "title": {
-      "cs": "Finále: soutěž podnikatelských záměrů",
-      "en": "Final: business plan competition"
+      "cs": "Závěrečná soutěž podnikatelských záměrů",
+      "en": "Final business plan competition"
     },
     "body": {
       "cs": "Na závěr projektu plánujeme online soutěž podnikatelských záměrů. Zapojit se mohou žáci všech tří partnerských škol, i ti, kteří se nezúčastnili zahraničních výjezdů. Týmy představí své návrhy a vysvětlí, komu by pomohly a jak by mohly uspět. Své návrhy posílejte do 27. března 2027. Výsledky zveřejníme po soutěži.",
@@ -253,8 +253,8 @@ window.PROJECT_ITEMS = [
       "en": "Learning beyond the exchange"
     },
     "body": {
-      "cs": "S pracovními listy a dalšími materiály z projektu se seznámili i mladší žáci české školy. Také děti, které necestovaly, mají možnost poznávat principy podnikavosti, používat angličtinu a rozvíjet vlastní nápady.",
-      "en": "Younger pupils at the Czech school were introduced to project worksheets and other materials. Children who did not travel also have a chance to explore enterprise, use English and develop their own ideas."
+      "cs": "S pracovními listy a dalšími projektovými materiály se seznámili i mladší žáci české školy. Děti, které se nezúčastnily mobilit, tak mohou také rozvíjet podnikavost, používat angličtinu a přicházet s vlastními nápady.",
+      "en": "Younger pupils at the Czech school were introduced to project worksheets and other materials. Children who did not take part in the mobilities can also develop their enterprising skills, use English and come up with their own ideas."
     },
     "image": "assets/classroom.jpg",
     "alt": {
@@ -271,12 +271,12 @@ window.PROJECT_ITEMS = [
     "kind": "story",
     "date": "",
     "title": {
-      "cs": "Když se skupina obmění",
-      "en": "When the group changes"
+      "cs": "Noví spolužáci, nová přátelství",
+      "en": "New classmates, new friendships"
     },
     "body": {
-      "cs": "Některým českým žákům bylo líto, že v květnu nepřijeli kamarádi, se kterými se seznámili v Rumunsku. Museli se seznámit s novými členy skupin. Ve známém prostředí se cítili jistěji a díky sociálním sítím se mohli dál poznávat.",
-      "en": "Some Czech pupils were disappointed that the friends they had met in Romania did not return in May. They had to get to know new group members. Familiar surroundings helped them feel more at ease, and social media gave them another way to get to know one another."
+      "cs": "Některým českým žákům bylo líto, že v květnu nepřijeli kamarádi, se kterými se seznámili v Rumunsku. V nově složených skupinách se učili navazovat další kontakty. Ve známém prostředí se cítili jistěji a díky sociálním sítím mohli zůstat v kontaktu s ostatními.",
+      "en": "Some Czech pupils were disappointed that the friends they had met in Romania did not return in May. They learnt to make new connections in the new groups. Familiar surroundings helped them feel more at ease, and social media enabled them to keep in touch with others."
     },
     "image": "assets/mini-country.jpg",
     "alt": {
@@ -293,8 +293,8 @@ window.PROJECT_ITEMS = [
       "en": "Crazy 8: eight ideas in eight minutes"
     },
     "body": {
-      "cs": "Vyber si problém ve svém okolí. Během osmi minut vymysli osm možných řešení. Zatím je nehodnoť. Potom vyber nápad, který by pomohl lidem nebo přírodě, a vysvětli proč. Můžeš psát, kreslit nebo požádat spolužáka, aby tvé nápady zapsal.",
-      "en": "Choose a problem in your community. Think of eight possible solutions in eight minutes. Do not judge them yet. Then choose an idea that could help people or nature and explain why. You can write, draw or ask a classmate to write down your ideas."
+      "cs": "Zamysli se nad konkrétním problémem, který řeší lidé ve tvém okolí. Během osmi minut vymysli osm možných řešení. Zatím je nehodnoť. Potom vyber nápad, který by mohl lidem skutečně pomoci, a vysvětli proč. Můžeš psát, kreslit nebo požádat spolužáka, aby tvé nápady zapsal.",
+      "en": "Think of a specific problem people in your community face. Come up with eight possible solutions in eight minutes. Do not judge them yet. Then choose an idea that could genuinely help people and explain why. You can write, draw or ask a classmate to write down your ideas."
     },
     "image": "assets/worksheet.jpg",
     "alt": {
@@ -337,8 +337,8 @@ window.PROJECT_ITEMS = [
       "en": "From idea to business plan"
     },
     "body": {
-      "cs": "Popřemýšlej, s jakými problémy se lidé ve tvém okolí skutečně potýkají. Vyber jeden konkrétní problém a zkus zjistit, koho se týká a co by mu pomohlo. Navrhni výrobek nebo službu, které bys mohl nabídnout. Stanov si cíl, který je konkrétní, měřitelný, dosažitelný, užitečný a časově vymezený (SMART). Promysli, co k jeho splnění potřebuješ, kolik by to stálo, kdo by měl o tvůj výrobek nebo službu zájem a jak bys pokryl náklady. Nakonec si ujasni, jak poznáš, že tvůj nápad lidem opravdu pomáhá.",
-      "en": "Think about the difficulties people in your community actually face. Choose one specific problem and find out who is affected and what might help. Suggest a product or service you could offer. Set a SMART goal: specific, measurable, achievable, relevant and time-bound. Think about what you need, how much it would cost, who might be interested in your product or service and how you would cover the costs. Finally, decide how you would know whether your idea was genuinely helping people."
+      "cs": "Popřemýšlej, s jakými problémy se lidé ve tvém okolí skutečně potýkají. Vyber jeden konkrétní problém a zjisti, koho se týká a co by těmto lidem pomohlo. Navrhni výrobek nebo službu, které bys mohl nabídnout. Stanov si konkrétní, měřitelný, dosažitelný, smysluplný a časově vymezený cíl (SMART). Promysli, co k jeho splnění potřebuješ, kolik by to stálo, kdo by měl o tvůj výrobek nebo službu zájem a jak bys pokryl náklady. Nakonec si ujasni, jak ověříš, že tvůj nápad lidem skutečně pomáhá.",
+      "en": "Think about the difficulties people in your community face. Choose one specific problem and find out who is affected and what might help them. Suggest a product or service you could offer. Set a SMART goal: specific, measurable, achievable, relevant and time-bound. Think about what you need, how much it would cost, who might be interested in your product or service and how you would cover the costs. Finally, decide how you will check whether your idea is genuinely helping people."
     },
     "image": "assets/ideas.jpg",
     "alt": {
@@ -355,12 +355,12 @@ window.PROJECT_ITEMS = [
     "kind": "resource",
     "date": "",
     "title": {
-      "cs": "Newsletter 01 · Rumunsko",
-      "en": "Newsletter 01 · Romania"
+      "cs": "Projektový zpravodaj č. 1 – Rumunsko",
+      "en": "Project newsletter 1 – Romania"
     },
     "body": {
-      "cs": "První setkání v Rumunsku, návštěvy podniků, zkušenosti žáků a začátky projektu. V angličtině.",
-      "en": "The first exchange in Romania, business visits, pupils’ experiences and the beginnings of the project. In English."
+      "cs": "První mobilita v Rumunsku, návštěvy podniků, zkušenosti žáků a začátky projektu. Zpravodaj je v angličtině.",
+      "en": "The first mobility in Romania, business visits, pupils’ experiences and the beginnings of the project. Available in English."
     },
     "links": [
       {
@@ -378,24 +378,24 @@ window.PROJECT_ITEMS = [
     "kind": "resource",
     "date": "",
     "title": {
-      "cs": "Newsletter 02 · Česko",
-      "en": "Newsletter 02 · Czechia"
+      "cs": "Projektový zpravodaj č. 2 – Česko",
+      "en": "Project newsletter 2 – Czechia"
     },
     "body": {
-      "cs": "Druhé setkání v Česku, podnikání šetrné k životnímu prostředí a využití projektových materiálů ve výuce. V češtině a angličtině.",
-      "en": "The second exchange in Czechia, environmentally responsible enterprise and the use of project materials in lessons. In Czech and English."
+      "cs": "Druhá mobilita v Česku, podnikání šetrné k životnímu prostředí a využití projektových materiálů ve výuce. Zpravodaj je v češtině a angličtině.",
+      "en": "The second mobility in Czechia, environmentally responsible enterprise and the use of project materials in lessons. Available in Czech and English."
     },
     "links": [
       {
         "label": {
-          "cs": "PDF česky",
+          "cs": "PDF v češtině",
           "en": "Czech PDF"
         },
         "url": "assets/newsletter-02-cz.pdf"
       },
       {
         "label": {
-          "cs": "PDF anglicky",
+          "cs": "PDF v angličtině",
           "en": "English PDF"
         },
         "url": "assets/newsletter-02-en.pdf"
@@ -412,8 +412,8 @@ window.PROJECT_ITEMS = [
       "en": "Day one in Tecuci"
     },
     "body": {
-      "cs": "První den v Rumunsku ve videu ze školního Instagramu.",
-      "en": "Day one in Romania, in a video from the school’s Instagram account."
+      "cs": "Záznam z prvního dne mobility v Rumunsku na školním Instagramu.",
+      "en": "A video of the first day of the mobility in Romania on the school’s Instagram account."
     },
     "links": [
       {
@@ -444,8 +444,8 @@ window.PROJECT_ITEMS = [
       "en": "Beskids and Rožnov"
     },
     "body": {
-      "cs": "Výlet do Beskyd a Rožnova během setkání v Česku. Video ze školního Instagramu.",
-      "en": "A trip to the Beskids and Rožnov during the exchange in Czechia. Video from the school’s Instagram account."
+      "cs": "Výlet do Beskyd a Rožnova pod Radhoštěm během mobility v Česku. Video ze školního Instagramu.",
+      "en": "A trip to the Beskids and Rožnov pod Radhoštěm during the mobility in Czechia, filmed for the school’s Instagram account."
     },
     "image": "assets/museum.jpg",
     "alt": {
@@ -468,12 +468,12 @@ window.PROJECT_ITEMS = [
     "kind": "media",
     "date": "",
     "title": {
-      "cs": "Rumunská fotogalerie",
-      "en": "Romanian photo gallery"
+      "cs": "Fotogalerie z mobility v Rumunsku",
+      "en": "Photo gallery: mobility in Romania"
     },
     "body": {
-      "cs": "Fotografie a reportáž hostitelské školy.",
-      "en": "Photographs and report from the host school."
+      "cs": "Fotografie a reportáž na webu hostitelské školy.",
+      "en": "Photographs and a report on the host school’s website."
     },
     "links": [
       {
@@ -503,8 +503,8 @@ window.PROJECT_ITEMS = [
       "en": "ZŠ M. Kudeříkové, Havířov"
     },
     "body": {
-      "cs": "Česko · Havířov · koordinátorská škola\n\nZákladní škola s 1.–9. ročníkem. V Česku trvá povinná školní docházka devět let. Základní vzdělávání se dělí na pětiletý první stupeň a čtyřletý druhý stupeň. Povinný je také poslední rok předškolního vzdělávání. Po základní škole mohou žáci pokračovat na střední škole.",
-      "en": "Czechia · Havířov · coordinating school\n\nA basic school covering Years 1–9. Compulsory school attendance in Czechia lasts nine years, with five years of primary and four years of lower secondary education. The final year of pre-primary education is also compulsory. Pupils can then continue to upper secondary school."
+      "cs": "Česko · Havířov · koordinátorská škola\n\nZákladní škola s 1.–9. ročníkem. Povinná školní docházka v Česku trvá devět let. Základní vzdělávání se dělí na pětiletý první stupeň a čtyřletý druhý stupeň. Povinný je také poslední rok předškolního vzdělávání. Po základní škole mohou žáci pokračovat na střední škole.",
+      "en": "Czechia · Havířov · coordinating school\n\nA school providing primary and lower secondary education (Years 1–9). Compulsory school attendance in Czechia lasts nine years, with five years of primary and four years of lower secondary education. The final year of pre-primary education is also compulsory. Pupils can then continue to upper secondary school."
     },
     "links": [
       {
@@ -547,8 +547,8 @@ window.PROJECT_ITEMS = [
       "en": "Școala Gimnazială „Ion Petrovici”"
     },
     "body": {
-      "cs": "Rumunsko · Tecuci\n\nZákladní škola s přípravným ročníkem a 1.–8. ročníkem. V Rumunsku se po přípravném ročníku děti učí čtyři roky na prvním stupni a další čtyři na druhém stupni. Následuje střední vzdělávání, obvykle v 9.–12. ročníku. Na rozdíl od Česka je povinné i středoškolské vzdělávání.",
-      "en": "Romania · Tecuci\n\nA school covering the preparatory year and Years 1–8. In Romania, the preparatory year is followed by four years of primary and four years of lower secondary education. Upper secondary education usually covers Years 9–12. Unlike in Czechia, upper secondary education is also compulsory."
+      "cs": "Rumunsko · Tecuci\n\nZákladní škola s přípravným ročníkem a 1.–8. ročníkem. Po přípravném ročníku následují čtyři roky vzdělávání na prvním stupni a čtyři na druhém stupni. Střední vzdělávání obvykle zahrnuje 9.–12. ročník. Na rozdíl od Česka je povinné i středoškolské vzdělávání.",
+      "en": "Romania · Tecuci\n\nA school covering the preparatory year and Years 1–8. The preparatory year is followed by four years of primary and four years of lower secondary education. Upper secondary education usually covers Years 9–12. Unlike in Czechia, upper secondary education is also compulsory."
     },
     "links": [
       {
@@ -577,8 +577,8 @@ window.PROJECT_ITEMS = [
       "en": "Haydar Akçelik Kız Mesleki ve Teknik Anadolu Lisesi"
     },
     "body": {
-      "cs": "Turecko · Istanbul\n\nDívčí střední odborná a technická škola. V Turecku trvá povinná školní docházka 12 let. Systém se dělí na tři čtyřleté stupně (4 + 4 + 4). Naše partnerská škola patří do posledního stupně a nabízí dívkám odborné vzdělávání. V Turecku existují také školy, které navštěvují společně dívky i chlapci.",
-      "en": "Türkiye · Istanbul\n\nA girls’ vocational and technical upper secondary school. Compulsory schooling in Türkiye lasts 12 years, divided into three four-year stages (4 + 4 + 4). Our partner school belongs to the final stage and provides vocational education for girls. Türkiye also has co-educational schools."
+      "cs": "Turecko · Istanbul\n\nDívčí střední odborná a technická škola. Povinná školní docházka v Turecku trvá 12 let a je rozdělena do tří čtyřletých stupňů (4 + 4 + 4). Naše partnerská škola poskytuje dívkám střední odborné vzdělání. V Turecku fungují také školy se společnou výukou dívek a chlapců.",
+      "en": "Türkiye · Istanbul\n\nA girls’ vocational and technical upper secondary school. Compulsory schooling in Türkiye lasts 12 years, divided into three four-year stages (4 + 4 + 4). Our partner school provides vocational upper secondary education for girls. Türkiye also has co-educational schools."
     },
     "links": [
       {
@@ -614,8 +614,8 @@ window.PROJECT_ITEMS = [
       "en": "Photo gallery: mobility in Czechia"
     },
     "body": {
-      "cs": "Výukové materiály a fotografie z projektového archivu.",
-      "en": "Teaching materials and photographs from the project archive."
+      "cs": "Fotografie a výukové materiály z projektového archivu.",
+      "en": "Photographs and teaching materials from the project archive."
     },
     "image": "assets/beskids.jpg",
     "alt": {
@@ -760,7 +760,7 @@ window.PROJECT_ITEMS = [
       "en": "Prague Castle from Charles Bridge"
     },
     "imageCredit": {
-      "cs": "Ilustrační foto · Kawon Kez Sel · CC0",
+      "cs": "Ilustrační fotografie · Kawon Kez Sel · CC0",
       "en": "Illustrative photograph · Kawon Kez Sel · CC0"
     },
     "imageSource": "https://commons.wikimedia.org/wiki/File:Prague_Castle_from_Charles_Bridge%2C_August_2025.jpg",
@@ -803,7 +803,7 @@ window.PROJECT_ITEMS = [
       "en": "Traditional house in Bucharest’s Village Museum"
     },
     "imageCredit": {
-      "cs": "Ilustrační foto · Gutza · CC BY-SA 3.0",
+      "cs": "Ilustrační fotografie · Gutza · CC BY-SA 3.0",
       "en": "Illustrative photograph · Gutza · CC BY-SA 3.0"
     },
     "imageSource": "https://commons.wikimedia.org/wiki/File:Bucharest-Village_Museum-House.jpg",
@@ -821,13 +821,13 @@ window.PROJECT_ITEMS = [
       "en": "Explore the exhibition and choose a detail that catches your eye. How can tourism benefit local people while protecting historic sites?"
     },
     "tag": {
-      "cs": "Rumunsko · digitální výstava",
+      "cs": "Rumunsko · online výstava",
       "en": "Romania · online exhibition"
     },
     "links": [
       {
         "label": {
-          "cs": "Digitální výstava",
+          "cs": "Online výstava",
           "en": "Online exhibition"
         },
         "url": "https://artsandculture.google.com/partner/peles-national-museum"
@@ -846,7 +846,7 @@ window.PROJECT_ITEMS = [
       "en": "Peleș Castle in autumn"
     },
     "imageCredit": {
-      "cs": "Ilustrační foto · Ciprian.lazar · CC BY-SA 4.0",
+      "cs": "Ilustrační fotografie · Ciprian.lazar · CC BY-SA 4.0",
       "en": "Illustrative photograph · Ciprian.lazar · CC BY-SA 4.0"
     },
     "imageSource": "https://commons.wikimedia.org/wiki/File:Pele%C8%99_Castle.jpg",
@@ -864,7 +864,7 @@ window.PROJECT_ITEMS = [
       "en": "Explore the rock-cut buildings of Cappadocia. Suggest rules visitors should follow to protect the landscape and respect local residents."
     },
     "tag": {
-      "cs": "Turecko · 360° prohlídka",
+      "cs": "Turecko · panoramatická prohlídka (360°)",
       "en": "Türkiye · 360° tour"
     },
     "links": [
@@ -889,7 +889,7 @@ window.PROJECT_ITEMS = [
       "en": "Fairy chimneys in Göreme"
     },
     "imageCredit": {
-      "cs": "Ilustrační foto · Niels Elgaard Larsen · CC BY-SA 3.0",
+      "cs": "Ilustrační fotografie · Niels Elgaard Larsen · CC BY-SA 3.0",
       "en": "Illustrative photograph · Niels Elgaard Larsen · CC BY-SA 3.0"
     },
     "imageSource": "https://commons.wikimedia.org/wiki/File:GoremeFairyChimneys.jpg",
@@ -932,7 +932,7 @@ window.PROJECT_ITEMS = [
       "en": "Excavations at Göbekli Tepe"
     },
     "imageCredit": {
-      "cs": "Ilustrační foto · E. Kücük / German Archaeological Institute · CC BY 4.0",
+      "cs": "Ilustrační fotografie · E. Kücük / German Archaeological Institute · CC BY 4.0",
       "en": "Illustrative photograph · E. Kücük / German Archaeological Institute · CC BY 4.0"
     },
     "imageSource": "https://commons.wikimedia.org/wiki/File:The_archaeological_site_of_G%C3%B6bekli_Tepe_-_main_excavation_area.png",
