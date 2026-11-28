@@ -337,8 +337,8 @@ window.PROJECT_ITEMS = [
       "en": "From idea to business plan"
     },
     "body": {
-      "cs": "Vyber si problém, který trápí lidi nebo ohrožuje životní prostředí. Navrhni vlastní řešení. Promysli, komu by tvůj podnikatelský záměr pomohl, kdo by měl zájem o tvůj výrobek nebo službu a jak bys získal peníze na uskutečnění svého záměru. Co by ti pomohlo uspět? Vymysli také logo nebo slogan.",
-      "en": "Choose a problem that affects people or threatens the environment. Propose your own solution. Think about who would benefit from your business idea, who might be interested in your product or service and how you would fund your project. What would help you succeed? Design a logo or slogan too."
+      "cs": "Popřemýšlej, s jakými problémy se lidé ve tvém okolí skutečně potýkají. Vyber jeden konkrétní problém a zkus zjistit, koho se týká a co by mu pomohlo. Navrhni výrobek nebo službu, které bys mohl nabídnout. Stanov si cíl, který je konkrétní, měřitelný, dosažitelný, užitečný a časově vymezený (SMART). Promysli, co k jeho splnění potřebuješ, kolik by to stálo, kdo by měl o tvůj výrobek nebo službu zájem a jak bys pokryl náklady. Nakonec si ujasni, jak poznáš, že tvůj nápad lidem opravdu pomáhá.",
+      "en": "Think about the difficulties people in your community actually face. Choose one specific problem and find out who is affected and what might help. Suggest a product or service you could offer. Set a SMART goal: specific, measurable, achievable, relevant and time-bound. Think about what you need, how much it would cost, who might be interested in your product or service and how you would cover the costs. Finally, decide how you would know whether your idea was genuinely helping people."
     },
     "image": "assets/ideas.jpg",
     "alt": {
