@@ -324,12 +324,12 @@ window.PROJECT_ITEMS = [
     "kind": "lesson",
     "date": "",
     "title": {
-      "cs": "Navrhni podnik, který pomáhá",
-      "en": "Design a business that helps others"
+      "cs": "Podnikatelský nápad, který pomáhá",
+      "en": "A business idea that makes a difference"
     },
     "body": {
-      "cs": "Jak může podnikání pomáhat lidem nebo chránit životní prostředí? Popiš problém a navrhni řešení. Vysvětli, komu by tvůj podnik pomáhal, jak by získával peníze na provoz a co by se díky němu mohlo změnit. Vymysli také logo nebo slogan. Jde o návrh, skutečný podnik zakládat nemusíš.",
-      "en": "How can a business help people or protect the environment? Describe a problem and propose a solution. Explain who your business would help, how it would pay its running costs and what difference it could make. Design a logo or slogan too. This is a proposal; you do not need to start a real business."
+      "cs": "Jak může podnikání pomáhat lidem nebo chránit životní prostředí? Vyber si problém a navrhni řešení. Vysvětli, komu by tvůj nápad pomohl, kde bys získal peníze na jeho uskutečnění a co by se díky němu mohlo změnit. Vymysli také logo nebo slogan. Zatím stačí dobrý nápad a plán.",
+      "en": "How can entrepreneurship help people or protect the environment? Choose a problem and propose a solution. Explain who your idea would help, how you would fund it and what difference it could make. Design a logo or slogan too. For now, all you need is a good idea and a plan."
     },
     "image": "assets/ideas.jpg",
     "alt": {
