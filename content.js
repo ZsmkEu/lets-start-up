@@ -324,12 +324,12 @@ window.PROJECT_ITEMS = [
     "kind": "lesson",
     "date": "",
     "title": {
-      "cs": "Podnikatelský nápad, který pomáhá",
-      "en": "A business idea that makes a difference"
+      "cs": "Od nápadu k podnikatelskému záměru",
+      "en": "From idea to business plan"
     },
     "body": {
-      "cs": "Jak může podnikání pomáhat lidem nebo chránit životní prostředí? Vyber si problém a navrhni řešení. Vysvětli, komu by tvůj nápad pomohl, kde bys získal peníze na jeho uskutečnění a co by se díky němu mohlo změnit. Vymysli také logo nebo slogan. Zatím stačí dobrý nápad a plán.",
-      "en": "How can entrepreneurship help people or protect the environment? Choose a problem and propose a solution. Explain who your idea would help, how you would fund it and what difference it could make. Design a logo or slogan too. For now, all you need is a good idea and a plan."
+      "cs": "Vyber si problém, který trápí lidi nebo ohrožuje životní prostředí. Navrhni řešení a promysli, komu by pomohlo, kdo by o něj měl zájem a jak bys získal peníze na jeho uskutečnění. Co by tvému záměru pomohlo uspět? Vymysli také logo nebo slogan.",
+      "en": "Choose a problem that affects people or the environment. Propose a solution and think about who would benefit, who might be interested in it and how you would fund it. What would help your business plan succeed? Design a logo or slogan too."
     },
     "image": "assets/ideas.jpg",
     "alt": {
