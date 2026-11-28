@@ -210,15 +210,24 @@ window.PROJECT_ITEMS = [
     "kind": "journey",
     "date": "27.–28.04.2027",
     "title": {
-      "cs": "Finále: soutěž podnikatelských nápadů",
-      "en": "Final: business idea competition"
+      "cs": "Finále: soutěž podnikatelských záměrů",
+      "en": "Final: business plan competition"
     },
     "body": {
-      "cs": "Projekt vyvrcholí plánovanou online soutěží podnikatelských plánů. Týmy představí své návrhy a vysvětlí, proč by mohly fungovat. Výsledky zveřejníme po soutěži.",
-      "en": "The project is due to culminate in an online business plan competition. Teams will present their ideas and explain why they could work. We will publish the results after the competition."
+      "cs": "Na závěr projektu plánujeme online soutěž podnikatelských záměrů. Zapojit se mohou žáci všech tří partnerských škol, i ti, kteří se nezúčastnili zahraničních výjezdů. Týmy představí své návrhy a vysvětlí, komu by pomohly a jak by mohly uspět. Své návrhy posílejte do 27. března 2027. Výsledky zveřejníme po soutěži.",
+      "en": "Towards the end of the project, we are planning an online business plan competition. Pupils from all three partner schools can take part, including those who have not travelled abroad with the project. Teams will present their proposals and explain who would benefit and how their ideas could succeed. Please send your proposals by 27 March 2027. We will publish the results after the competition."
     },
     "status": "planned",
-    "visual": "idea"
+    "visual": "idea",
+    "links": [
+      {
+        "label": {
+          "cs": "Připrav si návrh do soutěže",
+          "en": "Prepare your competition entry"
+        },
+        "url": "#competition"
+      }
+    ]
   },
   {
     "id": "brochure",
