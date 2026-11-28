@@ -562,7 +562,7 @@ window.PROJECT_ITEMS = [
           "cs": "Vzdělávací systém v Rumunsku",
           "en": "Education system in Romania"
         },
-        "url": "https://cnred.edu.ro/en/Education-System-in-Romania/"
+        "url": "https://www.oecd.org/en/publications/education-and-skills-in-romania_594cbb5d-en/full-report/school-education-giving-every-student-a-fair-chance-to-succeed_077ae82a.html"
       }
     ],
     "image": "assets/romania.jpg",
@@ -607,7 +607,7 @@ window.PROJECT_ITEMS = [
           "cs": "Vzdělávací systém v Turecku",
           "en": "Education system in Türkiye"
         },
-        "url": "https://www.etf.europa.eu/sites/default/files/2026-02/Country%20Fiche%202025_Turkiye_EN_web.pdf"
+        "url": "https://wenr.wes.org/country-profiles/country-overview/turkiye-country-overview/"
       }
     ],
     "countryVisual": "tr",
