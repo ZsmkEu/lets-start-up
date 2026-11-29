@@ -640,8 +640,8 @@ window.PROJECT_ITEMS = [
       "en": "Czechia / Česko"
     },
     "body": {
-      "cs": "Hlavní město: Praha. Jazyk: čeština. Měna: česká koruna. Koordinátorská škola sídlí v Havířově. Ahoj! Děkuji! Co bys návštěvníkovi ukázal ve svém městě?",
-      "en": "Capital: Prague. Language: Czech. Currency: Czech koruna. Our coordinating school is in Havířov. Ahoj! (Hi!) Děkuji! (Thank you!) What would you show a visitor in your town?"
+      "cs": "Hlavní město: Praha\nJazyk: čeština\nMěna: česká koruna\nKoordinátorská škola sídlí v Havířově.\n\nZákladní komunikační fráze\nAhoj!\nDěkuji!\n\nOtázka k zamyšlení\nCo bys návštěvníkovi ukázal ve svém městě?",
+      "en": "Capital: Prague\nLanguage: Czech\nCurrency: Czech koruna\nOur coordinating school is in Havířov.\n\nUseful everyday phrases\nAhoj! – Hi!\nDěkuji! – Thank you!\n\nQuestion to think about\nWhat would you show a visitor in your town?"
     },
     "tag": {
       "cs": "🇨🇿 Poznej zemi",
@@ -658,8 +658,8 @@ window.PROJECT_ITEMS = [
       "en": "Romania / România"
     },
     "body": {
-      "cs": "Hlavní město: Bukurešť. Jazyk: rumunština. Měna: rumunský leu. Partnerská škola sídlí v Tecuci. Bună! (Ahoj!) Mulțumesc! (Děkuji!) Najdeš v rumunštině něco, co ti připomíná češtinu nebo angličtinu?",
-      "en": "Capital: Bucharest. Language: Romanian. Currency: Romanian leu. Our partner school is in Tecuci. Bună! (Hi!) Mulțumesc! (Thank you!) Can you find anything in Romanian that reminds you of Czech or English?"
+      "cs": "Hlavní město: Bukurešť\nJazyk: rumunština\nMěna: rumunský leu\nPartnerská škola sídlí v Tecuci.\n\nZákladní komunikační fráze\nBună! – Ahoj!\nMulțumesc! – Děkuji!\n\nOtázka k zamyšlení\nZnáš nějaké rumunské slovo, které ti připomíná češtinu nebo angličtinu?",
+      "en": "Capital: Bucharest\nLanguage: Romanian\nCurrency: Romanian leu\nOur partner school is in Tecuci.\n\nUseful everyday phrases\nBună! – Hi!\nMulțumesc! – Thank you!\n\nQuestion to think about\nCan you think of a Romanian word that reminds you of Czech or English?"
     },
     "tag": {
       "cs": "🇷🇴 Poznej zemi",
@@ -676,8 +676,8 @@ window.PROJECT_ITEMS = [
       "en": "Türkiye"
     },
     "body": {
-      "cs": "Hlavní město: Ankara. Jazyk: turečtina. Měna: turecká lira. Merhaba! (Dobrý den!) Teşekkür ederim! (Děkuji!) Nauč se turecký pozdrav a zkus ho použít při příštím setkání.",
-      "en": "Capital: Ankara. Language: Turkish. Currency: Turkish lira. Merhaba! (Hello!) Teşekkür ederim! (Thank you!) Learn a Turkish greeting and try using it at the next meeting."
+      "cs": "Hlavní město: Ankara\nJazyk: turečtina\nMěna: turecká lira\nPartnerská škola sídlí v Istanbulu.\n\nZákladní komunikační fráze\nMerhaba! – Dobrý den!\nTeşekkür ederim! – Děkuji!\n\nÚkol\nNauč se turecký pozdrav a zkus ho použít při komunikaci s tureckými spolužáky.",
+      "en": "Capital: Ankara\nLanguage: Turkish\nCurrency: Turkish lira\nOur partner school is in Istanbul.\n\nUseful everyday phrases\nMerhaba! – Hello!\nTeşekkür ederim! – Thank you!\n\nYour task\nLearn a Turkish greeting and try using it when you speak to Turkish pupils."
     },
     "tag": {
       "cs": "🇹🇷 Poznej zemi",
