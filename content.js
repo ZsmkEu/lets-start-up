@@ -8,8 +8,8 @@ window.PROJECT_ITEMS = [
       "en": "Project launch in Prague"
     },
     "body": {
-      "cs": "Česká škola představila schválený projekt na úvodním semináři Erasmus+. Partnerství tvoří školy ze tří zemí.",
-      "en": "The Czech school presented the approved project at an introductory Erasmus+ seminar. The partnership brings together schools from three countries."
+      "cs": "Dne 8. října 2025 představila ZŠ M. Kudeříkové v Havířově svůj nově schválený projekt na úvodním semináři Erasmus+ v Praze. Projekt byl schválen v červnu 2025 a probíhá od října 2025 do září 2027 ve spolupráci se školami v Rumunsku a Turecku. Jeho cílem je rozvíjet podnikavost a tvořivost žáků a přiblížit jim společenský a kulturní rozměr podnikání. Žáci se seznamují se sociálním podnikáním, hledají řešení šetrná k životnímu prostředí a učí se řešit společenské situace prostřednictvím divadla fórum. Projekt vyvrcholí online soutěží podnikatelských záměrů před odbornou porotou. Na semináři zástupci školy získali praktické informace, sdíleli první zkušenosti a navázali kontakty s dalšími školami zapojenými do programu Erasmus+.",
+      "en": "On 8 October 2025, ZŠ M. Kudeříkové in Havířov presented its newly approved project at an introductory Erasmus+ seminar in Prague. Approved in June 2025, the project runs from October 2025 to September 2027 in partnership with schools in Romania and Türkiye. It aims to develop pupils’ creativity and enterprising skills and introduce them to the social and cultural dimensions of entrepreneurship. Pupils learn about social entrepreneurship, explore environmentally sustainable solutions and use forum theatre to address social situations. The project will culminate in an online business plan competition, with pupils presenting their proposals to a panel of experts. At the seminar, school representatives gained practical information, shared their initial experiences and made contacts with other schools taking part in Erasmus+."
     },
     "status": "done",
     "links": [
@@ -21,16 +21,15 @@ window.PROJECT_ITEMS = [
         "url": "https://www.instagram.com/skolakuderikova/"
       }
     ],
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Prague_Castle_from_Charles_Bridge%2C_August_2025.jpg/960px-Prague_Castle_from_Charles_Bridge%2C_August_2025.jpg",
+    "image": "assets/erasmus-launch.jpg",
     "alt": {
-      "cs": "Pražský hrad z Karlova mostu",
-      "en": "Prague Castle from Charles Bridge"
+      "cs": "Grafika s nápisem Erasmus+",
+      "en": "Graphic featuring the Erasmus+ name"
     },
     "imageCredit": {
-      "cs": "Ilustrační fotografie · Kawon Kez Sel · CC0",
-      "en": "Illustrative photograph · Kawon Kez Sel · CC0"
+      "cs": "Grafika z původního příspěvku školy",
+      "en": "Graphic from the school’s original post"
     },
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Prague_Castle_from_Charles_Bridge%2C_August_2025.jpg",
     "visual": "castle"
   },
   {
@@ -159,15 +158,15 @@ window.PROJECT_ITEMS = [
     "links": [
       {
         "label": {
-          "cs": "Reportáž: první den",
-          "en": "Report: day one"
+          "cs": "Školní web – reportáž z prvního dne",
+          "en": "School website – day one report"
         },
         "url": "https://www.skolakuderikova.cz/prispevky/erasmus-293.php"
       },
       {
         "label": {
-          "cs": "Reportáž: druhý a třetí den",
-          "en": "Report: days two and three"
+          "cs": "Školní web – reportáž z druhého a třetího dne",
+          "en": "School website – days two and three"
         },
         "url": "https://www.skolakuderikova.cz/prispevky/erasmus-297.php"
       }
@@ -424,7 +423,6 @@ window.PROJECT_ITEMS = [
         "url": "https://www.instagram.com/reel/DXFblbpDJMa/"
       }
     ],
-    "video": "https://www.instagram.com/reel/DXFblbpDJMa/",
     "image": "assets/romania.jpg",
     "alt": {
       "cs": "Účastníci setkání v Rumunsku",
@@ -460,8 +458,7 @@ window.PROJECT_ITEMS = [
         },
         "url": "https://www.instagram.com/reel/DYSIVPFqfDX/"
       }
-    ],
-    "video": "https://www.instagram.com/reel/DYSIVPFqfDX/"
+    ]
   },
   {
     "id": "gallery-ro",
