@@ -203,6 +203,7 @@ window.PROJECT_ITEMS = [
       }
     ],
     "video": "assets/vanocni-jarmark-2026.mp4",
+    "poster": "assets/vanocni-jarmark-2026-poster.webp",
     "visual": "fair"
   },
   {
