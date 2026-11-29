@@ -182,8 +182,8 @@ window.PROJECT_ITEMS = [
       "en": "Christmas fair 2026"
     },
     "body": {
-      "cs": "Škola zve žáky, jejich rodiny, přátele školy i veřejnost na tradiční vánoční jarmark. V 16 hodin začíná jarmark a vystoupení žáků, v 18 hodin rozsvítíme vánoční strom a v 19 hodin akce končí. Po jarmarku zde najdete fotografie, zkušenosti žáků a informace o jejich zapojení.",
-      "en": "The school invites pupils, their families, friends of the school and the wider community to its traditional Christmas fair. The fair and pupil performances begin at 16:00, the Christmas tree lights will be switched on at 18:00 and the event ends at 19:00. After the fair, we will share photographs, pupils’ experiences and details of how they took part."
+      "cs": "Vánoce se blíží! Žáci zvou rodiny, přátele školy i veřejnost na vánoční jarmark na školním dvorku ZŠ Marie Kudeříkové v Havířově. Těšit se můžete na vánoční dobroty, ručně vyráběné výrobky, dekorace a teplé nápoje. V krátké videopozvánce žáci lákají zejména na palačinky, horký punč, dekorace a vánoční stromeček. Jarmark a vystoupení žáků začínají v 16:00, v 18:00 se rozsvítí vánoční strom a v 19:00 akce končí. Přijďte si užít předvánoční atmosféru!",
+      "en": "Christmas is just around the corner! Our pupils invite families, friends of the school and the wider community to a Christmas fair in the courtyard of ZŠ Marie Kudeříkové in Havířov. Look forward to festive treats, handmade crafts, decorations and hot drinks. In their short video invitation, the pupils highlight pancakes, hot punch, decorations and the Christmas tree. The fair and pupils’ performances begin at 16:00, the Christmas tree lights will be switched on at 18:00, and the event ends at 19:00. Come and enjoy the festive atmosphere with us!"
     },
     "status": "planned",
     "links": [
@@ -202,6 +202,7 @@ window.PROJECT_ITEMS = [
         "url": "https://www.instagram.com/p/Dfzgf_Rxdcg/"
       }
     ],
+    "video": "assets/vanocni-jarmark-2026.mp4",
     "visual": "fair"
   },
   {
