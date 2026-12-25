@@ -169,6 +169,20 @@ window.PROJECT_ITEMS = [
           "en": "School website – days two and three"
         },
         "url": "https://www.skolakuderikova.cz/prispevky/erasmus-297.php"
+      },
+      {
+        "label": {
+          "cs": "Zpravodaj č. 3 (česky, PDF)",
+          "en": "Newsletter 03 (CZ, PDF)"
+        },
+        "url": "assets/newsletter-03-cz.pdf"
+      },
+      {
+        "label": {
+          "cs": "Zpravodaj č. 3 (anglicky, PDF)",
+          "en": "Newsletter 03 (EN, PDF)"
+        },
+        "url": "assets/newsletter-03-en.pdf"
       }
     ],
     "visual": "tr"
@@ -400,6 +414,36 @@ window.PROJECT_ITEMS = [
           "en": "English PDF"
         },
         "url": "assets/newsletter-02-en.pdf"
+      }
+    ],
+    "visual": "book"
+  },
+  {
+    "id": "n3",
+    "kind": "resource",
+    "date": "",
+    "title": {
+      "cs": "Projektový zpravodaj č. 3 – Turecko",
+      "en": "Project newsletter 3 – Türkiye"
+    },
+    "body": {
+      "cs": "Třetí mobilita v Istanbulu, společné aktivity, kultura a osobní zážitky Viki a Káji. Zpravodaj je v češtině a angličtině.",
+      "en": "The third mobility in Istanbul, shared activities, culture and Viki and Kája’s personal experiences. Available in Czech and English."
+    },
+    "links": [
+      {
+        "label": {
+          "cs": "PDF v češtině",
+          "en": "Czech PDF"
+        },
+        "url": "assets/newsletter-03-cz.pdf"
+      },
+      {
+        "label": {
+          "cs": "PDF v angličtině",
+          "en": "English PDF"
+        },
+        "url": "assets/newsletter-03-en.pdf"
       }
     ],
     "visual": "book"
